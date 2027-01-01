@@ -98,7 +98,7 @@ jobs:
         with:
           version: 10.34.5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: ${{ matrix.node-version }}
           cache: pnpm
@@ -209,7 +209,7 @@ jobs:
         with:
           version: 10.34.5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24.18.0
           package-manager-cache: false
@@ -321,7 +321,7 @@ jobs:
           ref: ${{ needs.identity.outputs.commit }}
           persist-credentials: false
       - name: Set up Node.js without package-manager configuration
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24.18.0
           package-manager-cache: false
@@ -412,7 +412,7 @@ jobs:
           ref: ${{ needs.identity.outputs.commit }}
           persist-credentials: false
       - name: Set up Node.js without package-manager configuration
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24.18.0
           package-manager-cache: false
@@ -477,7 +477,7 @@ jobs:
           ref: ${{ needs.identity.outputs.commit }}
           persist-credentials: false
       - name: Set up Node.js without package-manager configuration
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24.18.0
           package-manager-cache: false
